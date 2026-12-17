@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0917-reverse-only-letters](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0917-reverse-only-letters) |
+| [2299-strong-password-checker-ii](https://github.com/csevaibhav/LeetCode-Problems/tree/master/2299-strong-password-checker-ii) |
 ## Stack
 |  |
 | ------- |

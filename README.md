@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [1207-unique-number-of-occurrences](https://github.com/csevaibhav/LeetCode-Problems/tree/master/1207-unique-number-of-occurrences) |
 ## Sorting
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0283-move-zeroes) |
+| [1207-unique-number-of-occurrences](https://github.com/csevaibhav/LeetCode-Problems/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
 |  |
 | ------- |

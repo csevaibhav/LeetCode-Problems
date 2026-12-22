@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0049-group-anagrams) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [1207-unique-number-of-occurrences](https://github.com/csevaibhav/LeetCode-Problems/tree/master/1207-unique-number-of-occurrences) |
@@ -94,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->

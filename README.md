@@ -111,4 +111,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0014-longest-common-prefix) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/csevaibhav/LeetCode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
